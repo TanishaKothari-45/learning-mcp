@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Wrangler build output
+.wrangler/
+dist/
+
+# Environment & secrets — NEVER commit these
+.env
+.env.local
+.dev.vars
+
+# Agent skills & rules (local tooling only)
+.agent/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
